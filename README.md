@@ -4,6 +4,7 @@
 
 - **[Serverless URL Shortener with Click Analytics](https://github.com/mahbub-alahi/url-shortener-project)** — Team project using AWS Lambda, API Gateway, DynamoDB, and CloudFormation for short links, redirects, and click tracking.
 - **[Waypoint](https://github.com/mahbub-alahi/Waypoint)** — Built a Django trail finder with search, park filters, forms, database relationships, and automated tests.
+- **Azure Infrastructure Automation (Terraform + Ansible)** — Built and validated Azure infrastructure with Terraform; extended the deployment with Ansible to configure Linux web nodes. Repositories are private.
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
