@@ -1,5 +1,10 @@
 <h1>Hi, I'm Alahi, an <a href=https://linkedin.com/in/mahbub-alahi-08681011a/>IT Professional</a> ☺ </h1>
 
+## Cloud and Software Projects
+
+- **[Serverless URL Shortener with Click Analytics](https://github.com/mahbub-alahi/url-shortener-project)** — Team project using AWS Lambda, API Gateway, DynamoDB, and CloudFormation for short links, redirects, and click tracking.
+- **[Waypoint](https://github.com/mahbub-alahi/Waypoint)** — Built a Django trail finder with search, park filters, forms, database relationships, and automated tests.
+
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 - <b>osTicket (Help Desk Ticketing System)</b>
