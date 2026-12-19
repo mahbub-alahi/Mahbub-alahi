@@ -10,6 +10,12 @@
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/mahbub-alahi/configure-ad)
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/mahbub-alahi/azure-network-protocols)
 
+## Selected Team Projects
+
+- **Hospital Appointment System:** Contributed notification service documentation and Kubernetes deployment evidence. [PR #47](https://github.com/akinnirunseyi-web/hospital-appointment-system/pull/47) · [PR #51](https://github.com/akinnirunseyi-web/hospital-appointment-system/pull/51)
+- **DocuMind:** Implemented correspondence cleaning and redaction, and validated analytics outputs.
+- **GenAI Multi-Agent Automation:** Built document retrieval and contributed to the Streamlit interface and evaluation.
+
 <h2>🤳Connect with me:</h2>
 
 
